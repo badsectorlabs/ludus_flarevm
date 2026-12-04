@@ -1,3 +1,5 @@
 ---
 ludus_flarevm_use_flarevm_wallpaper: true
 ludus_flarevm_config_file: "https://raw.githubusercontent.com/mandiant/flare-vm/refs/heads/main/config.xml"
+# Times the wait for the Flare install is retried after WinRM drops, e.g. during Boxstarter reboots
+ludus_flarevm_wait_max_retries: 20

@@ -23,7 +23,7 @@
     - name: Check if maximum retries reached
       ansible.builtin.fail:
         msg: "Maximum retries ({{ retry_count }}) reached"
-      when: retry_count | int == 5
+      when: retry_count | int >= ludus_flarevm_wait_max_retries | int
 
     - name: Don't give up quite yet
       ansible.builtin.debug:
